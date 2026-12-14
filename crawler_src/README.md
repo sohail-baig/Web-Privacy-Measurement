@@ -26,10 +26,3 @@ Preparation requires the original crawl artifacts and manifests. Results are gen
 
 Open `report.ipynb` in a notebook viewer to read its saved text, figures and tables without execution. To rerun it, open it from this project root after restoring the original analysis outputs. Set `RECOMPUTE = True` only with the original prepared CSVs and DNS cache. A Jupyter-capable editor is optional; crawler and analysis commands need only `requirements.txt`.
 
-## Submission contents and remaining data
-
-Submit `report.ipynb`, `crawler_src/`, `analysis/`, the four `crawl_data_<mode>/` folders and `requirements.txt`. Keep only Python source in `analysis/` for the requested layout; generated outputs are working files. Keep crawl manifests alongside the artifacts so preparation can reproduce the datasets. Exclude `.git/`, `.venv/`, `__pycache__/`, `.staging/`, notebook checkpoints and `.gitkeep` placeholders from the upload.
-
-**This checkout does not contain crawl artifacts or the original DNS cache.** Git excludes these files. Restore them from the measurement machine before submission. The saved report describes 119 completed visits (30 Desktop, 29 Mobile, 30 Block, 30 Ignore); check its missing Mobile visit and limitations against the original evidence. Cleaning the source tree does not verify those results.
-
-The two `__init__.py` files mark `crawler_src` and `analysis` as Python packages. Keep them for predictable imports and `python -m analysis.run`.
